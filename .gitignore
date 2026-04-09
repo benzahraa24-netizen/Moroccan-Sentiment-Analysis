@@ -1,0 +1,13 @@
+# Environnements virtuels
+venv/
+env/
+.env
+
+# Fichiers de données (à décommenter si tes datasets sont trop lourds)
+# *.csv
+# *.xlsx
+
+# Gros modèles de Deep Learning (HuggingFace)
+*.bin
+*.pt
+*.h5
